@@ -55,31 +55,31 @@ Penyimpanan lokal dikelola melalui kelas `StorageService`. Nama kunci dibuat seb
 
 Screenshot berikut memperlihatkan tampilan dan fungsi utama aplikasi TargetBelajar. Simpan gambar dengan nama berkas yang tercantum di dalam folder `screenshots/` pada direktori utama proyek.
 
-### 1. Halaman Login — `loginpage.png`
+### 1. Halaman Login
 
 ![Halaman Login TargetBelajar](screenshots/loginpage.png)
 
 Halaman login merupakan tampilan awal bagi pengguna yang belum memiliki sesi aktif. Pengguna mengisi nama tampilan dan dapat mencentang opsi **Ingat Saya** agar sesi dapat dikenali ketika aplikasi dibuka kembali. Aplikasi tidak meminta password karena sistem login pada tugas ini hanya menggunakan nama tampilan dan penyimpanan lokal.
 
-### 2. Halaman Utama — `frontpage.png`
+### 2. Halaman Utama
 
 ![Halaman Utama TargetBelajar](screenshots/frontpage.png)
 
 Halaman utama ditampilkan setelah pengguna berhasil masuk. Pada halaman ini terdapat ringkasan jumlah target yang telah selesai dibandingkan dengan total target. Pengguna juga dapat membuka menu pengaturan, keluar dari aplikasi, atau menambahkan target belajar.
 
-### 3. Form Tambah Target — `tambahtugas.png`
+### 3. Form Tambah Target
 
 ![Form Tambah Target](screenshots/tambahtugas.png)
 
 Tampilan ini digunakan untuk menambahkan target belajar baru. Pengguna mengisi judul target dan memilih tanggal tenggat. Setelah tombol simpan ditekan, data target disimpan melalui `StorageService` dan ditampilkan pada daftar target.
 
-### 4. Halaman Pengaturan — `pengaturan.png`
+### 4. Halaman Pengaturan
 
 ![Halaman Pengaturan TargetBelajar](screenshots/pengaturan.png)
 
 Halaman pengaturan menyediakan pilihan ukuran teks, tema terang atau gelap, dan durasi sesi. Setiap perubahan preferensi disimpan secara lokal sehingga pilihan pengguna tetap diterapkan ketika aplikasi dijalankan kembali.
 
-### 5. Halaman Utama dengan Target — `frontpageisi.png`
+### 5. Halaman Utama dengan Target
 
 ![Halaman Utama dengan Daftar Target](screenshots/frontpageisi.png)
 
